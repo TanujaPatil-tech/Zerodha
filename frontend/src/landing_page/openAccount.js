@@ -7,7 +7,7 @@ function OpenAccount() {
   const checkUser = async () => {
     try {
       const { data } = await axios.get(
-        "http://localhost:3002/auth/",
+        "http://https://zerodha-1-pqzv.onrender.com/auth/",
         { withCredentials: true }
       );
 

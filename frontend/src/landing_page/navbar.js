@@ -7,7 +7,7 @@ function Navbar() {
   const checkUser = async () => {
     try {
       const { data } = await axios.get(
-        "http://localhost:3002/auth/",
+        "http://https://zerodha-1-pqzv.onrender.com/auth/",
         { withCredentials: true }
       );
 
@@ -30,7 +30,7 @@ function Navbar() {
   const handleLogout = async () => {
     try {
       await axios.post(
-        "http://localhost:3002/auth/logout",
+        "http://https://zerodha-1-pqzv.onrender.com/auth/logout",
         {},
         { withCredentials: true }
       );

@@ -36,7 +36,7 @@ const Signup = () => {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:3002/auth/signup",
+        "http://https://zerodha-1-pqzv.onrender.com/auth/signup",
         {
           username,
           email,
