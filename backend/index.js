@@ -232,6 +232,7 @@ app.post("/newOrder", async (req, res) => {
 mongoose.connect(uri)
   .then(() => {
     console.log("DB connected!");
+      console.log("Connected database:", mongoose.connection.name);
 
     app.listen(PORT, () => {
       console.log(`App started on port ${PORT}`);
