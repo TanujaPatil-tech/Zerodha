@@ -109,10 +109,13 @@ function Navbar() {
               </li>
 
               <li className="nav-item">
-                <a className="nav-link active" href="http://localhost:3001">
-                  Dashboard
-                </a>
-              </li>
+              <a
+                className="nav-link active"
+                href="https://zerodha-dashboard-l8hf.onrender.com"
+               >
+                Dashboard
+                   </a>
+               </li>
 
             </ul>
           </form>
