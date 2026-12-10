@@ -56,9 +56,9 @@ const Login = () => {
           password: "",
         });
 
-        setTimeout(() => {
-          navigate("/");
-        }, 1000);
+       setTimeout(() => {
+  window.location.href = "https://zerodha-d.onrender.com";
+}, 1000);
       } else {
         toast.error(data.message || "Login failed");
       }
