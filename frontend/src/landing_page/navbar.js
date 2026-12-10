@@ -111,7 +111,7 @@ function Navbar() {
               <li className="nav-item">
               <a
                 className="nav-link active"
-                href="https://zerodha-dashboard-l8hf.onrender.com"
+                href="https://zerodha-d.onrender.com"
                >
                 Dashboard
                    </a>
