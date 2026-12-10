@@ -19,10 +19,12 @@ const uri = process.env.MONGO_URL;
 const app = express();
 
 app.use(cors({
-  origin:[
-      "http://localhost:3000",
-      "http://localhost:3001"
-],
+  origin: [
+    "http://localhost:3000",
+    "http://localhost:3001",
+    "https://zerodha-2-wnot.onrender.com",
+    "https://zerodha-d.onrender.com"
+  ],
   credentials: true
 }));
 
