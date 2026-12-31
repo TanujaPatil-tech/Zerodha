@@ -4,6 +4,33 @@ A full-stack stock trading platform inspired by Zerodha, built using the MERN st
 
 The application demonstrates full-stack web development, REST API integration, database management, authentication, and deployment.
 
+## 🏗️ Project Architecture
+
+The Zerodha Clone project is divided into three main parts:
+
+### 1. Frontend
+- Built using React.js.
+- Provides the user interface for the application.
+- Handles user interactions and API requests.
+
+### 2. Dashboard
+- Provides portfolio and trading-related information.
+- Displays user account details.
+- Supports dashboard interactions and authentication.
+
+### 3. Backend
+- Built using Node.js and Express.js.
+- Handles API requests and application logic.
+- Manages authentication and database operations.
+- Uses MongoDB to store application data.
+
+### 🔄 Application Workflow
+
+1. Users interact with the frontend.
+2. Frontend communicates with the backend through APIs.
+3. Backend processes requests and interacts with MongoDB.
+4. The application returns the required data to the frontend and dashboard.
+
 ## ✨ Features
 
 - **User Authentication:** Secure user signup and login functionality.
