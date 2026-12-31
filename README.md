@@ -147,6 +147,12 @@ Check the scripts inside each `package.json` if your project uses different comm
 
 The objective of this project is to develop a stock trading platform inspired by Zerodha while gaining practical experience in React.js, Node.js, Express.js, MongoDB, API development, authentication, and full-stack application deployment.
 
+## 📚 Future Improvements
+
+- Improve dashboard UI and user experience.
+- Add more portfolio analytics.
+- Enhance application security.
+
 ## 👩‍💻 Author
 
 **Tanuja Patil**
